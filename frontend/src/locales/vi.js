@@ -2209,7 +2209,7 @@ export default {
   'The short break between the bursts of a rest-pause set.': 'Khoảng nghỉ ngắn giữa các đợt tập trong một hiệp rest-pause.',
   'Each exercise can have its own rest too. Set it in the exercise settings of a routine.': 'Mỗi bài tập cũng có thể có thời gian nghỉ riêng. Thiết lập trong cài đặt bài tập của lịch tập.',
   'iPhone doesn’t let openGym vibrate. A sound or a flash does the job.': 'iPhone không cho phép openGym rung. Thay vào đó, hãy dùng âm thanh hoặc đèn flash.',
-  'No account, no cloud. Back it up anytime in Data & backup.': 'Không cần tài khoản, không dùng đám mây. Bạn có thể sao lưu bất cứ lúc nào trong Dữ liệu & sao lưu.',
+  'No account, no cloud. Back it up anytime in Data & backup.': 'Không cần tài khoản, không dùng đám mây. Bạn có thể sao lưu bất cứ lúc nào trong Dữ liệu & Sao lưu.',
   'Effort per set is off. Turn it on in Settings → Workout to keep rating.': 'Đánh giá nỗ lực mỗi hiệp đang tắt. Bật trong Cài đặt → Buổi tập để tiếp tục đánh giá.',
   'Enter the code your other device shows under Settings → Account → Add another device. This device then gets a passkey of its own.': 'Nhập mã hiển thị trên thiết bị kia tại Cài đặt → Tài khoản → Thêm thiết bị khác. Thiết bị này sau đó sẽ được cấp một mã khóa riêng.',
   'Open Settings → Account → “Pair the mobile app” on the openGym site you’re already signed into, then enter its address and the code shown there.': 'Mở Cài đặt → Tài khoản → “Ghép nối ứng dụng di động” trên trang openGym bạn đã đăng nhập, sau đó nhập địa chỉ trang và mã hiển thị ở đó.',
@@ -6029,4 +6029,7 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "Của bạn. Chọn nó trong ứng dụng trên điện thoại: Cài đặt, Giao diện & Trang chủ, Biểu tượng ứng dụng.",
   "Yours. Settings, Look & Home, App icon.": "Của bạn. Cài đặt, Giao diện & Trang chủ, Biểu tượng ứng dụng.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym có một cô em gái. Ăn uống, thực phẩm bổ sung và cân nặng, trên máy chủ của riêng bạn như openGym, không quảng cáo và không ai nhòm ngó. Đang trong bản beta riêng, và bạn đến sớm đấy.",
+  "Stored only in this browser. Back it up in Data & backup.": "Chỉ lưu trong trình duyệt này. Hãy sao lưu trong Dữ liệu & Sao lưu.",
+  "All data stays in this browser": "Mọi dữ liệu chỉ nằm trong trình duyệt này",
+  "No account, no cloud. Back it up anytime in Data & backup.": "Không tài khoản, không đám mây. Sao lưu bất cứ lúc nào trong Dữ liệu & Sao lưu.",
 };

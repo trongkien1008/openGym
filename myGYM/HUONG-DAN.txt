@@ -1,0 +1,35 @@
+myGYM - ứng dụng theo dõi tập gym cá nhân (dựa trên openGym), giao diện tiếng Việt
+==================================================================================
+
+CÁCH DÙNG
+  Nhấp đúp vào myGYM/index.html. Trang mở ngay trong trình duyệt (Chrome, Edge, Firefox, Safari),
+  không cần cài đặt, không cần internet, không cần máy chủ, không cần tài khoản.
+
+TẢI VỀ
+  Trên GitHub: Code -> Download ZIP (cả repo), giải nén rồi mở myGYM/index.html.
+  Hoặc: git clone https://github.com/trongkien1008/openGym
+  QUAN TRỌNG: myGYM phải nằm cạnh thư mục catalogue/ như trong repo, vì ảnh và clip bài tập
+  được đọc từ ../catalogue/media/. Muốn chép đi nơi khác, hãy chép cả hai:
+      thư-mục-mới/myGYM/
+      thư-mục-mới/catalogue/media/   (hai thư mục con: still và clip)
+
+DỮ LIỆU CỦA BẠN
+  - Mọi dữ liệu (kế hoạch, buổi tập, cân nặng) lưu trong trình duyệt bạn đang dùng, trên máy này.
+    Trình duyệt khác hoặc máy khác sẽ có dữ liệu riêng, không tự đồng bộ.
+  - Xóa dữ liệu duyệt web (cookie / site data) là mất dữ liệu.
+  - Một số trình duyệt gắn dữ liệu với vị trí thư mục. Hãy đặt myGYM ở một chỗ cố định và đừng
+    đổi tên hay di chuyển nó sau khi đã dùng. Nếu cần chuyển, hãy sao lưu trước.
+  - SAO LƯU: Cài đặt -> Dữ liệu & Sao lưu -> xuất tệp. Cần khôi phục thì nhập lại tệp đó.
+
+LƯU Ý
+  - Đây là bản chạy trực tiếp từ tệp: không đồng bộ, không thông báo đẩy, không cài như ứng
+    dụng (PWA). Muốn các tính năng đó, hãy đưa thư mục lên máy chủ web có HTTPS (ví dụ Firebase
+    Hosting, xem docs/FIREBASE_PERSONAL_VI.md).
+  - Giao diện đã dịch tiếng Việt. Tên bài tập và hướng dẫn kỹ thuật vẫn là tiếng Anh.
+  - Chỉ đóng gói tiếng Việt và tiếng Anh. Ngôn ngữ khác trong danh sách chọn sẽ hiện tiếng Anh.
+  - assets/app.js là mã đã đóng gói sẵn (không đọc được). Mã nguồn gốc nằm ở thư mục frontend/.
+
+GIẤY PHÉP
+  Mã nguồn: openGym, GNU AGPL v3.0 (xem LICENSE).
+  Ảnh và clip bài tập (catalogue/media/): (c) Aliaksandr Makatserchyk, Gym visual, chỉ được dùng
+  trong openGym, xem catalogue/media/NOTICE.md. Dùng cá nhân thì được; đừng đăng lại công khai.
